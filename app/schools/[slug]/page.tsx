@@ -12,7 +12,6 @@ import { schoolService } from "@/app/services/school.service";
 import SchoolHero from "@/components/schools/SchoolHero";
 import SchoolOverview from "@/components/schools/SchoolOverview";
 import ContactCard from "@/components/schools/ContactCard";
-import SchoolStats from "@/components/schools/SchoolStats";
 
 interface PageProps {
   params: Promise<{
